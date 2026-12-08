@@ -1,0 +1,4 @@
+ticket_id,created_at,requester,category,priority,description,status,assignee
+INC-1001,2026-12-01 08:30,A. Ndlovu,Hardware,High,Laptop will not power on,Open,Unassigned
+INC-1002,2026-12-01 09:15,K. Dlamini,Access,Medium,Password reset required,In Progress,Service Desk
+INC-1003,2026-12-02 10:05,S. Mokoena,Software,Low,Request to install approved PDF reader,Resolved,Desktop Support
